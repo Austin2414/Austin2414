@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Austin Chandler 
 
-<!--
-**Austin2414/Austin2414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a scale operator transitioning into software engineering.
 
-Here are some ideas to get you started:
+I build real-world applications to solve practical problems and I’m learning full-stack web development through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’ve built
+- Commercial inventory & truck shipment application (private)
+- Weekly time-card calculator
+- Rock Paper Scissors game
+- Calculator app
+- Landing page website
+
+## Tech stack
+- JavaScript
+- TypeScript
+- React
+- PostgreSQL
+- HTML & CSS
+
+## What I’m learning
+I’m beginning full-stack Java development, focusing on object-oriented programming and Spring Boot alongside my web development work.
+
+## What I’m looking for
+A junior software engineering role or internship where I can continue growing while building reliable, real-world systems.
