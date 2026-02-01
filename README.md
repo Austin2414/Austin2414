@@ -6,6 +6,7 @@ I build real-world applications to solve practical problems and I’m learning f
 
 ## What I’ve built
 - Commercial inventory & truck shipment application (private)
+- Vehicle Build Planner
 - Weekly time-card calculator
 - Rock Paper Scissors game
 - Calculator app
